@@ -1,5 +1,5 @@
 /**
- * @author [Complete aquí su nombre completo]
+ * @author Elian Javier Fernandez Franco 
  */
 import java.util.Locale;
 import java.util.Scanner;
