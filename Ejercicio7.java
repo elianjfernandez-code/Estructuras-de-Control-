@@ -1,5 +1,5 @@
 /**
- * @author [Complete aquí su nombre completo]
+ * @author Elian Javier Fernandez Franco 
  */
 import java.util.Locale;
 import java.util.Scanner;
@@ -7,7 +7,7 @@ import java.util.Scanner;
 public class Ejercicio7 {
     public static void main(String[] args) {
         Scanner entrada = new Scanner(System.in);
-        entrada.useLocale(Locale.US); // los decimales se escriben con punto
+        entrada.useLocale(Locale.US); 
 
         double numero;
         double suma = 0;
